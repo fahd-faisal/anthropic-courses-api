@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# 5-Day Marathon Prep Meal Plan (Vegan)\n\n## Overview\n**Your Stats:** 178cm, 68kg | **Goal:** Optimize energy for 42km race in 5 days\n\n---\n\n## Day 1-3: HIGH CARB LOADING PHASE (70% carbs, 15% protein, 15% fat)\n*Target: ~3,000-3,200 calories/day*\n\n### **Day 1 Sample**\n\n**Breakfast (7am)**\n- Oatmeal with banana, dates, and almond butter\n- Green tea\n- *~600 cal*\n\n**Mid-Morning Snack (10am)**\n- Rice cakes with tahini and jam\n- *~250 cal*\n\n**Lunch (1pm)**\n- Pasta with tomato sauce, white beans, spinach\n- Olive oil drizzle\n- *~700 cal*\n\n**Afternoon Snack (4pm)**\n- Smoothie: plant milk, mango, hemp seeds, oat flour\n- *~350 cal*\n\n**Dinner (7pm)**\n- White rice, lentil curry with coconut milk, steamed broccoli\n- Naan bread\n- *~800 cal*\n\n**Evening (9pm)**\n- Banana with peanut butter\n- *~200 cal*\n\n---\n\n## Day 4: TAPER & HYDRATION FOCUS\n*Lower volume, maintain carbs, light digestion*\n\n- Reduce portions by 20%\n- White rice, white pasta (easier digestion)\n- Avoid high-fiber foods\n- Focus on hydration: 3-4L water + electrolyte drinks\n- *~2,500 calories*\n\n---\n\n## Day 5: RACE DAY\n\n**3-4 hours before start:**\n- Toast with jam + banana\n- Water\n- *~400 cal*\n\n**During race (every 30-45 min):**\n- Energy gels or dates\n- Electrolyte sports drink\n- *~200 cal/hour*\n\n---\n\n## Key Guidelines\n\u2713 **Hydrate constantly** (especially days 4-5)  \n\u2713 **Prioritize:** Pasta, rice, potatoes, oats, bread  \n\u2713 **Protein sources:** Beans, lentils, tofu, nuts, seeds  \n\u2713 **Avoid day 4-5:** High fiber, fatty foods, spicy foods  \n\u2713 **Rest well:** 8+ hours sleep each night  \n\n**Good luck with your marathon! \ud83c\udfc3\u200d\u2642\ufe0f**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "68",
+        "goal": "Marathon runner preparing for a 42km race in 5 days",
+        "restrictions": "Vegan diet"
+      },
+      "solution_criteria": [
+        "Meal plan includes 4-5 meals/snacks distributed throughout the day with adequate carbohydrates for endurance training",
+        "All meals and ingredients are vegan-compliant with no animal products",
+        "Plan provides sufficient protein from plant-based sources to support muscle recovery",
+        "Includes practical, specific meals rather than generic suggestions"
+      ],
+      "task_description": "Write a compact 1 day meal plan for an athlete",
+      "scenario": "Testing with a specific sport discipline (e.g., marathon runner) and specific dietary restrictions (e.g., vegan) to verify the meal plan accommodates both performance nutrition needs and constraints"
+    },
+    "score": 3,
+    "reasoning": "The solution violates multiple mandatory requirements. While it provides daily caloric totals (3,000-3,200 cal for Days 1-3, 2,500 for Day 4) and includes specific foods with timing, it critically fails to provide: (1) exact portion sizes for most ingredients, (2) macronutrient breakdowns for meals and daily totals, and (3) complete meal plans for Days 2-3. The task explicitly requires 'meals with exact foods, portions, and timing' and 'macronutrient breakdown' as mandatory elements. The solution only fully delivers these for Day 1 and partially for Day 4-5. The vegan compliance and secondary criteria are met, but the absence of precise portions and complete macronutrient data across all days constitutes a failure of mandatory requirements."
+  },
+  {
+    "output": "# 7-Day Balanced Performance & Recovery Meal Plan\n**For: 180cm, 75kg athlete**\n\n---\n\n## Daily Nutrition Target\n- **Calories:** ~2,500-2,700 kcal\n- **Protein:** 135-150g (1.8-2g per kg)\n- **Carbs:** 300-350g (4-4.5g per kg)\n- **Fat:** 75-85g (1g per kg)\n\n---\n\n## MONDAY\n\n**Breakfast**\n- Oatmeal (60g) with banana, berries, almonds\n- Greek yogurt (150g)\n- *~500 kcal | P:18g | C:65g | F:12g*\n\n**Morning Snack**\n- Apple + almond butter (25g)\n- *~220 kcal | P:7g | C:25g | F:10g*\n\n**Lunch**\n- Grilled chicken breast (180g)\n- Brown rice (150g cooked)\n- Roasted vegetables (broccoli, carrot, bell pepper)\n- Olive oil dressing\n- *~650 kcal | P:38g | C:75g | F:12g*\n\n**Pre-Workout Snack** *(if training)*\n- White rice cake + honey + banana\n- *~200 kcal | P:3g | C:50g | F:0.5g*\n\n**Dinner**\n- Salmon (150g)\n- Sweet potato (200g)\n- Green salad with olive oil\n- *~650 kcal | P:32g | C:70g | F:15g*\n\n**Evening Snack**\n- Cottage cheese (150g) + berries\n- *~150 kcal | P:28g | C:12g | F:1g*\n\n---\n\n## TUESDAY\n\n**Breakfast**\n- 3 whole eggs + 2 egg whites\n- Whole grain toast (2 slices)\n- Avocado (\u00bd)\n- *~500 kcal | P:25g | C:40g | F:18g*\n\n**Morning Snack**\n- Protein shake: whey (30g), oats (40g), banana\n- *~250 kcal | P:30g | C:32g | F:2g*\n\n**Lunch**\n- Lean ground turkey (180g)\n- Pasta (120g dry) with tomato sauce\n- Spinach salad\n- *~680 kcal | P:40g | C:75g | F:12g*\n\n**Pre-Workout Snack**\n- Rice cakes (2) + jam\n- *~180 kcal | P:2g | C:42g | F:0.5g*\n\n**Dinner**\n- Lean beef (150g)\n- Quinoa (150g cooked)\n- Roasted Brussels sprouts\n- *~620 kcal | P:35g | C:68g | F:14g*\n\n**Evening Snack**\n- Casein protein (25g) + almonds (20g)\n- *~200 kcal | P:28g | C:5g | F:10g*\n\n---\n\n## WEDNESDAY\n\n**Breakfast**\n- Greek yogurt (200g)\n- Granola (40g)\n- Honey, berries, walnuts\n- *~480 kcal | P:20g | C:58g | F:14g*\n\n**Morning Snack**\n- Banana + protein bar\n- *~240 kcal | P:20g | C:32g | F:5g*\n\n**Lunch**\n- Tuna (180g canned in water, drained)\n- White rice (160g cooked)\n- Corn, peas, carrots\n- Olive oil drizzle\n- *~620 kcal | P:35g | C:78g | F:8g*\n\n**Pre-Workout Snack**\n- Orange + honey\n- *~180 kcal | P:2g | C:45g | F:0.5g*\n\n**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "75",
+        "goal": "balanced performance and recovery",
+        "restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals (breakfast, lunch, dinner) plus snacks for a complete day",
+        "Includes appropriate macronutrient balance (carbohydrates, proteins, fats) suitable for general athletic performance",
+        "All meals are practical and quick to prepare",
+        "Meal plan is compact and fits on a single page or concise format"
+      ],
+      "task_description": "Write a compact 1 day meal plan for an athlete",
+      "scenario": "Testing with minimal input (e.g., only 'athlete' with no sport type or preferences specified) to verify the prompt generates a balanced, generalizable default meal plan that works for typical athletic needs"
+    },
+    "score": 4,
+    "reasoning": "The solution demonstrates excellent nutritional content and meets the mandatory requirements for macronutrient breakdown, exact foods with portions, and timing. However, it commits a critical error by providing a 7-day meal plan when the task explicitly requests a compact '1 day meal plan.' Additionally, the solution is incomplete (cuts off mid-Wednesday) and lacks a final daily total summary. While the quality of nutritional information is high, the fundamental misalignment with the task scope (1 day vs. 7 days) and incompleteness are significant deficiencies that prevent a higher score."
+  },
+  {
+    "output": "# 12-Hour Mountain Bike Race Meal Plan\n## 6500+ Calorie Vegetarian Diet (No Nuts)\n\n---\n\n## DAILY CALORIE BREAKDOWN\n- **Total: ~6500 calories**\n- Carbs: 60% (975g) | Protein: 15% (244g) | Fat: 25% (181g)\n\n---\n\n## BREAKFAST (1,200 calories)\n**Goal: Carb-heavy, quick digestion**\n\n- 3 cups cooked oatmeal with honey (900 cal)\n- 2 large bananas (210 cal)\n- 1 cup whole milk (150 cal)\n- 1 tbsp sunflower seed butter (90 cal)\n- Black coffee or tea\n\n*Prep tip: Cook oatmeal night before for quick morning assembly*\n\n---\n\n## MID-MORNING SNACK (800 calories)\n**Goal: Energy before training**\n\n- 2 large smoothie bowls:\n  - 2 cups Greek yogurt (260 cal)\n  - 4 cups mixed berries (240 cal)\n  - 3 cups granola (450 cal)\n  - 2 tbsp sunflower seeds (150 cal)\n\n---\n\n## LUNCH (1,400 calories)\n**Goal: Substantial fuel + protein**\n\n- 2 cups cooked white rice (400 cal)\n- 2 cups lentil curry (500 cal)\n- Large side salad with olive oil dressing (200 cal)\n- 2 whole wheat pita breads (300 cal)\n\n---\n\n## PRE-RIDE SNACK (600 calories)\n**Goal: Easily digestible carbs**\n\n- Energy bars: 3 commercial sports bars (600 cal)\n  - *Examples: Clif Bar, GU Energy Bar, KIND bars*\n\n---\n\n## DURING 12-HOUR RIDE (1,200 calories)\n**Goal: Sustained energy without stomach upset**\n\n- **Hourly intake:**\n  - 1 energy gel pack every 45 min (200 cal/pack \u00d7 5 = 1,000 cal)\n  - 1 liter sports drink (240 cal)\n  - 2-3 energy chews or dried fruit packets (300 cal)\n\n---\n\n## DINNER (Post-Ride Recovery, 700 calories)\n**Goal: Refuel + muscle repair**\n\n- 2 cups cooked quinoa (400 cal)\n- 1.5 cups chickpea and vegetable stir-fry (250 cal)\n- 1 tbsp sesame oil (120 cal)\n- Herbal tea\n\n---\n\n## EVENING SNACK (600 calories)\n**Goal: Overnight recovery**\n\n- Protein-rich bedtime option:\n  - 2 cups cottage cheese (400 cal)\n  - 1.5 cups diced pineapple (150 cal)\n  - 1 tbsp honey (60 cal)\n\n---\n\n## HYDRATION STRATEGY\n- **Daily:** 4+ liters water\n- **During ride:** 500ml per hour of sports drink\n- **Electrolytes:** Include sodium in gels/drinks (critical for 12-hour effort)\n\n---\n\n## PROTEIN SOURCES (No Nuts)\n- Greek yogurt, cottage cheese, milk\n- Eggs (if allowed), legumes\n- Tofu, tempeh, seitan\n- Protein powder (pea/rice/hemp blend)\n- Sunflower/pumpkin seeds\n\n---\n\n## TRAINING DAY ADJUSTMENTS\n- Increase carbs to 70% on race day\n- Reduce fiber 24 hours pre-race\n- Practice race nutrition during training to avoid GI issues\n\n---\n\n## WEEKLY PREP TIPS\n1. **Batch cook:** Rice, quinoa, curries (freeze portions)\n2. **Energy bars:** Buy commercial or make homemade (oat-based)\n3. **Hydration:** Pre-make sports drink batches\n4. **Test:** Run this plan 3-4 weeks before race day\n\nThis plan prioritizes carbohydrate availability for glycogen stores while meeting ultra-endurance caloric demands.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "188 cm",
+        "weight": "82 kg",
+        "goal": "Ultra-endurance athlete preparing for a 12-hour mountain bike race requiring 6500+ calories daily",
+        "restrictions": "Vegetarian, no nuts"
+      },
+      "solution_criteria": [
+        "Meal plan totals 6500+ calories across all meals and snacks",
+        "All meals are practical to consume/prepare and fit within a compact format",
+        "Plan adheres to vegetarian diet and excludes nuts",
+        "Macronutrient distribution supports endurance performance (carbs emphasized for fuel)"
+      ],
+      "task_description": "Write a compact 1 day meal plan for an athlete",
+      "scenario": "Testing with extreme caloric requirements (e.g., ultra-endurance athlete needing 6000+ calories) to ensure the plan scales appropriately while maintaining meal practicality and compactness"
+    },
+    "score": 6,
+    "reasoning": "The solution meets all mandatory requirements with exact foods, portions, timing, daily caloric total, and macronutrient breakdown clearly stated. It adheres to vegetarian and nut-free restrictions. However, there are notable arithmetic inconsistencies in the mid-morning snack (800 vs 1,100 cal) and during-ride sections (1,200 vs 1,540 cal) that create confusion about whether the plan actually totals 6,500 calories. Additionally, the protein target appears nutritionally excessive for an endurance athlete. Despite these calculation errors, the core structure, meal planning approach, and practical guidance are sound and well-organized. The errors are in execution/math rather than conceptual approach."
+  }
+]

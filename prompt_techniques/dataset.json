@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "goal": "balanced performance and recovery",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals (breakfast, lunch, dinner) plus snacks for a complete day",
+      "Includes appropriate macronutrient balance (carbohydrates, proteins, fats) suitable for general athletic performance",
+      "All meals are practical and quick to prepare",
+      "Meal plan is compact and fits on a single page or concise format"
+    ],
+    "task_description": "Write a compact 1 day meal plan for an athlete",
+    "scenario": "Testing with minimal input (e.g., only 'athlete' with no sport type or preferences specified) to verify the prompt generates a balanced, generalizable default meal plan that works for typical athletic needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "82 kg",
+      "goal": "Ultra-endurance athlete preparing for a 12-hour mountain bike race requiring 6500+ calories daily",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan totals 6500+ calories across all meals and snacks",
+      "All meals are practical to consume/prepare and fit within a compact format",
+      "Plan adheres to vegetarian diet and excludes nuts",
+      "Macronutrient distribution supports endurance performance (carbs emphasized for fuel)"
+    ],
+    "task_description": "Write a compact 1 day meal plan for an athlete",
+    "scenario": "Testing with extreme caloric requirements (e.g., ultra-endurance athlete needing 6000+ calories) to ensure the plan scales appropriately while maintaining meal practicality and compactness"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Marathon runner preparing for a 42km race in 5 days",
+      "restrictions": "Vegan diet"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4-5 meals/snacks distributed throughout the day with adequate carbohydrates for endurance training",
+      "All meals and ingredients are vegan-compliant with no animal products",
+      "Plan provides sufficient protein from plant-based sources to support muscle recovery",
+      "Includes practical, specific meals rather than generic suggestions"
+    ],
+    "task_description": "Write a compact 1 day meal plan for an athlete",
+    "scenario": "Testing with a specific sport discipline (e.g., marathon runner) and specific dietary restrictions (e.g., vegan) to verify the meal plan accommodates both performance nutrition needs and constraints"
+  }
+]

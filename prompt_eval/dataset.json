@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Create a JSON configuration object for an AWS Lambda function that processes S3 events, with environment variables for a DynamoDB table name and log level",
+    "format": "json",
+    "solution_criteria": "Must include valid JSON syntax, Lambda function configuration properties, S3 event trigger definition, environment variables section with DynamoDB table name and log level, and proper nesting of all objects"
+  },
+  {
+    "task": "Write a Python function that takes an AWS CloudFormation stack name and returns a boolean indicating whether the stack exists by checking the response status code from a describe_stacks call",
+    "format": "python",
+    "solution_criteria": "Must use boto3 client, handle the exception when stack doesn't exist, return a boolean value, and accept stack name as a parameter"
+  },
+  {
+    "task": "Create a regular expression that matches valid AWS IAM role ARN formats (e.g., arn:aws:iam::123456789012:role/MyRoleName)",
+    "format": "regex",
+    "solution_criteria": "Must match valid ARN patterns with 12-digit account IDs and alphanumeric role names with hyphens and slashes, and reject invalid formats with missing components or incorrect separators"
+  }
+]

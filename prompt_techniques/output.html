@@ -1,0 +1,462 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">4.3 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">0.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a specific sport discipline (e.g., marathon runner) and specific dietary restrictions (e.g., vegan) to verify the meal plan accommodates both performance nutrition needs and constraints</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178<br><strong>weight:</strong> 68<br><strong>goal:</strong> Marathon runner preparing for a 42km race in 5 days<br><strong>restrictions:</strong> Vegan diet</td>
+                <td class="criteria">• Meal plan includes 4-5 meals/snacks distributed throughout the day with adequate carbohydrates for endurance training<br>• All meals and ingredients are vegan-compliant with no animal products<br>• Plan provides sufficient protein from plant-based sources to support muscle recovery<br>• Includes practical, specific meals rather than generic suggestions</td>
+                <td class="output"><pre># 5-Day Marathon Prep Meal Plan (Vegan)
+
+## Overview
+**Your Stats:** 178cm, 68kg | **Goal:** Optimize energy for 42km race in 5 days
+
+---
+
+## Day 1-3: HIGH CARB LOADING PHASE (70% carbs, 15% protein, 15% fat)
+*Target: ~3,000-3,200 calories/day*
+
+### **Day 1 Sample**
+
+**Breakfast (7am)**
+- Oatmeal with banana, dates, and almond butter
+- Green tea
+- *~600 cal*
+
+**Mid-Morning Snack (10am)**
+- Rice cakes with tahini and jam
+- *~250 cal*
+
+**Lunch (1pm)**
+- Pasta with tomato sauce, white beans, spinach
+- Olive oil drizzle
+- *~700 cal*
+
+**Afternoon Snack (4pm)**
+- Smoothie: plant milk, mango, hemp seeds, oat flour
+- *~350 cal*
+
+**Dinner (7pm)**
+- White rice, lentil curry with coconut milk, steamed broccoli
+- Naan bread
+- *~800 cal*
+
+**Evening (9pm)**
+- Banana with peanut butter
+- *~200 cal*
+
+---
+
+## Day 4: TAPER & HYDRATION FOCUS
+*Lower volume, maintain carbs, light digestion*
+
+- Reduce portions by 20%
+- White rice, white pasta (easier digestion)
+- Avoid high-fiber foods
+- Focus on hydration: 3-4L water + electrolyte drinks
+- *~2,500 calories*
+
+---
+
+## Day 5: RACE DAY
+
+**3-4 hours before start:**
+- Toast with jam + banana
+- Water
+- *~400 cal*
+
+**During race (every 30-45 min):**
+- Energy gels or dates
+- Electrolyte sports drink
+- *~200 cal/hour*
+
+---
+
+## Key Guidelines
+✓ **Hydrate constantly** (especially days 4-5)  
+✓ **Prioritize:** Pasta, rice, potatoes, oats, bread  
+✓ **Protein sources:** Beans, lentils, tofu, nuts, seeds  
+✓ **Avoid day 4-5:** High fiber, fatty foods, spicy foods  
+✓ **Rest well:** 8+ hours sleep each night  
+
+**Good luck with your marathon! 🏃‍♂️**</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">The solution violates multiple mandatory requirements. While it provides daily caloric totals (3,000-3,200 cal for Days 1-3, 2,500 for Day 4) and includes specific foods with timing, it critically fails to provide: (1) exact portion sizes for most ingredients, (2) macronutrient breakdowns for meals and daily totals, and (3) complete meal plans for Days 2-3. The task explicitly requires 'meals with exact foods, portions, and timing' and 'macronutrient breakdown' as mandatory elements. The solution only fully delivers these for Day 1 and partially for Day 4-5. The vegan compliance and secondary criteria are met, but the absence of precise portions and complete macronutrient data across all days constitutes a failure of mandatory requirements.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with minimal input (e.g., only 'athlete' with no sport type or preferences specified) to verify the prompt generates a balanced, generalizable default meal plan that works for typical athletic needs</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180<br><strong>weight:</strong> 75<br><strong>goal:</strong> balanced performance and recovery<br><strong>restrictions:</strong> none</td>
+                <td class="criteria">• Meal plan covers all three meals (breakfast, lunch, dinner) plus snacks for a complete day<br>• Includes appropriate macronutrient balance (carbohydrates, proteins, fats) suitable for general athletic performance<br>• All meals are practical and quick to prepare<br>• Meal plan is compact and fits on a single page or concise format</td>
+                <td class="output"><pre># 7-Day Balanced Performance & Recovery Meal Plan
+**For: 180cm, 75kg athlete**
+
+---
+
+## Daily Nutrition Target
+- **Calories:** ~2,500-2,700 kcal
+- **Protein:** 135-150g (1.8-2g per kg)
+- **Carbs:** 300-350g (4-4.5g per kg)
+- **Fat:** 75-85g (1g per kg)
+
+---
+
+## MONDAY
+
+**Breakfast**
+- Oatmeal (60g) with banana, berries, almonds
+- Greek yogurt (150g)
+- *~500 kcal | P:18g | C:65g | F:12g*
+
+**Morning Snack**
+- Apple + almond butter (25g)
+- *~220 kcal | P:7g | C:25g | F:10g*
+
+**Lunch**
+- Grilled chicken breast (180g)
+- Brown rice (150g cooked)
+- Roasted vegetables (broccoli, carrot, bell pepper)
+- Olive oil dressing
+- *~650 kcal | P:38g | C:75g | F:12g*
+
+**Pre-Workout Snack** *(if training)*
+- White rice cake + honey + banana
+- *~200 kcal | P:3g | C:50g | F:0.5g*
+
+**Dinner**
+- Salmon (150g)
+- Sweet potato (200g)
+- Green salad with olive oil
+- *~650 kcal | P:32g | C:70g | F:15g*
+
+**Evening Snack**
+- Cottage cheese (150g) + berries
+- *~150 kcal | P:28g | C:12g | F:1g*
+
+---
+
+## TUESDAY
+
+**Breakfast**
+- 3 whole eggs + 2 egg whites
+- Whole grain toast (2 slices)
+- Avocado (½)
+- *~500 kcal | P:25g | C:40g | F:18g*
+
+**Morning Snack**
+- Protein shake: whey (30g), oats (40g), banana
+- *~250 kcal | P:30g | C:32g | F:2g*
+
+**Lunch**
+- Lean ground turkey (180g)
+- Pasta (120g dry) with tomato sauce
+- Spinach salad
+- *~680 kcal | P:40g | C:75g | F:12g*
+
+**Pre-Workout Snack**
+- Rice cakes (2) + jam
+- *~180 kcal | P:2g | C:42g | F:0.5g*
+
+**Dinner**
+- Lean beef (150g)
+- Quinoa (150g cooked)
+- Roasted Brussels sprouts
+- *~620 kcal | P:35g | C:68g | F:14g*
+
+**Evening Snack**
+- Casein protein (25g) + almonds (20g)
+- *~200 kcal | P:28g | C:5g | F:10g*
+
+---
+
+## WEDNESDAY
+
+**Breakfast**
+- Greek yogurt (200g)
+- Granola (40g)
+- Honey, berries, walnuts
+- *~480 kcal | P:20g | C:58g | F:14g*
+
+**Morning Snack**
+- Banana + protein bar
+- *~240 kcal | P:20g | C:32g | F:5g*
+
+**Lunch**
+- Tuna (180g canned in water, drained)
+- White rice (160g cooked)
+- Corn, peas, carrots
+- Olive oil drizzle
+- *~620 kcal | P:35g | C:78g | F:8g*
+
+**Pre-Workout Snack**
+- Orange + honey
+- *~180 kcal | P:2g | C:45g | F:0.5g*
+
+**</pre></td>
+                <td class="score-col"><span class="score score-low">4</span></td>
+                <td class="reasoning">The solution demonstrates excellent nutritional content and meets the mandatory requirements for macronutrient breakdown, exact foods with portions, and timing. However, it commits a critical error by providing a 7-day meal plan when the task explicitly requests a compact '1 day meal plan.' Additionally, the solution is incomplete (cuts off mid-Wednesday) and lacks a final daily total summary. While the quality of nutritional information is high, the fundamental misalignment with the task scope (1 day vs. 7 days) and incompleteness are significant deficiencies that prevent a higher score.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with extreme caloric requirements (e.g., ultra-endurance athlete needing 6000+ calories) to ensure the plan scales appropriately while maintaining meal practicality and compactness</td>
+                <td class="prompt-inputs"><strong>height:</strong> 188 cm<br><strong>weight:</strong> 82 kg<br><strong>goal:</strong> Ultra-endurance athlete preparing for a 12-hour mountain bike race requiring 6500+ calories daily<br><strong>restrictions:</strong> Vegetarian, no nuts</td>
+                <td class="criteria">• Meal plan totals 6500+ calories across all meals and snacks<br>• All meals are practical to consume/prepare and fit within a compact format<br>• Plan adheres to vegetarian diet and excludes nuts<br>• Macronutrient distribution supports endurance performance (carbs emphasized for fuel)</td>
+                <td class="output"><pre># 12-Hour Mountain Bike Race Meal Plan
+## 6500+ Calorie Vegetarian Diet (No Nuts)
+
+---
+
+## DAILY CALORIE BREAKDOWN
+- **Total: ~6500 calories**
+- Carbs: 60% (975g) | Protein: 15% (244g) | Fat: 25% (181g)
+
+---
+
+## BREAKFAST (1,200 calories)
+**Goal: Carb-heavy, quick digestion**
+
+- 3 cups cooked oatmeal with honey (900 cal)
+- 2 large bananas (210 cal)
+- 1 cup whole milk (150 cal)
+- 1 tbsp sunflower seed butter (90 cal)
+- Black coffee or tea
+
+*Prep tip: Cook oatmeal night before for quick morning assembly*
+
+---
+
+## MID-MORNING SNACK (800 calories)
+**Goal: Energy before training**
+
+- 2 large smoothie bowls:
+  - 2 cups Greek yogurt (260 cal)
+  - 4 cups mixed berries (240 cal)
+  - 3 cups granola (450 cal)
+  - 2 tbsp sunflower seeds (150 cal)
+
+---
+
+## LUNCH (1,400 calories)
+**Goal: Substantial fuel + protein**
+
+- 2 cups cooked white rice (400 cal)
+- 2 cups lentil curry (500 cal)
+- Large side salad with olive oil dressing (200 cal)
+- 2 whole wheat pita breads (300 cal)
+
+---
+
+## PRE-RIDE SNACK (600 calories)
+**Goal: Easily digestible carbs**
+
+- Energy bars: 3 commercial sports bars (600 cal)
+  - *Examples: Clif Bar, GU Energy Bar, KIND bars*
+
+---
+
+## DURING 12-HOUR RIDE (1,200 calories)
+**Goal: Sustained energy without stomach upset**
+
+- **Hourly intake:**
+  - 1 energy gel pack every 45 min (200 cal/pack × 5 = 1,000 cal)
+  - 1 liter sports drink (240 cal)
+  - 2-3 energy chews or dried fruit packets (300 cal)
+
+---
+
+## DINNER (Post-Ride Recovery, 700 calories)
+**Goal: Refuel + muscle repair**
+
+- 2 cups cooked quinoa (400 cal)
+- 1.5 cups chickpea and vegetable stir-fry (250 cal)
+- 1 tbsp sesame oil (120 cal)
+- Herbal tea
+
+---
+
+## EVENING SNACK (600 calories)
+**Goal: Overnight recovery**
+
+- Protein-rich bedtime option:
+  - 2 cups cottage cheese (400 cal)
+  - 1.5 cups diced pineapple (150 cal)
+  - 1 tbsp honey (60 cal)
+
+---
+
+## HYDRATION STRATEGY
+- **Daily:** 4+ liters water
+- **During ride:** 500ml per hour of sports drink
+- **Electrolytes:** Include sodium in gels/drinks (critical for 12-hour effort)
+
+---
+
+## PROTEIN SOURCES (No Nuts)
+- Greek yogurt, cottage cheese, milk
+- Eggs (if allowed), legumes
+- Tofu, tempeh, seitan
+- Protein powder (pea/rice/hemp blend)
+- Sunflower/pumpkin seeds
+
+---
+
+## TRAINING DAY ADJUSTMENTS
+- Increase carbs to 70% on race day
+- Reduce fiber 24 hours pre-race
+- Practice race nutrition during training to avoid GI issues
+
+---
+
+## WEEKLY PREP TIPS
+1. **Batch cook:** Rice, quinoa, curries (freeze portions)
+2. **Energy bars:** Buy commercial or make homemade (oat-based)
+3. **Hydration:** Pre-make sports drink batches
+4. **Test:** Run this plan 3-4 weeks before race day
+
+This plan prioritizes carbohydrate availability for glycogen stores while meeting ultra-endurance caloric demands.</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The solution meets all mandatory requirements with exact foods, portions, timing, daily caloric total, and macronutrient breakdown clearly stated. It adheres to vegetarian and nut-free restrictions. However, there are notable arithmetic inconsistencies in the mid-morning snack (800 vs 1,100 cal) and during-ride sections (1,200 vs 1,540 cal) that create confusion about whether the plan actually totals 6,500 calories. Additionally, the protein target appears nutritionally excessive for an endurance athlete. Despite these calculation errors, the core structure, meal planning approach, and practical guidance are sound and well-organized. The errors are in execution/math rather than conceptual approach.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    
